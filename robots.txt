@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://personality.dounia1acdemy.com/sitemap.xml
